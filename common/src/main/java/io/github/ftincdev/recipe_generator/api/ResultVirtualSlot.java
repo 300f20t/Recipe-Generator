@@ -16,12 +16,9 @@ public class ResultVirtualSlot extends VirtualSlot {
     public void render(GuiGraphics guiGraphics, int leftPos, int topPos, boolean isHovered) {
         int screenX = leftPos + x - OFFSET;
         int screenY = topPos + y - OFFSET;
-    
-        int borderColor = BORDER_COLOR;
-        int bgColor = BACKGROUND_COLOR;
-    
-        guiGraphics.fill(screenX - 1, screenY - 1, screenX + SIZE + 1, screenY + SIZE + 1, borderColor);
-        guiGraphics.fill(screenX, screenY, screenX + SIZE, screenY + SIZE, bgColor);
+
+        guiGraphics.fill(screenX - 1, screenY - 1, screenX + SIZE + 1, screenY + SIZE + 1, BORDER_COLOR);
+        guiGraphics.fill(screenX, screenY, screenX + SIZE, screenY + SIZE, BACKGROUND_COLOR);
 
         if (isHovered) {
             guiGraphics.fill(screenX + OFFSET, screenY + OFFSET, screenX + BASE_SIZE + OFFSET, screenY + BASE_SIZE + OFFSET, COLOR_HOVERED);

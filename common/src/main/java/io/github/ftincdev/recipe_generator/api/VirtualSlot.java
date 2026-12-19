@@ -6,10 +6,9 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
 public class VirtualSlot implements IVirtualSlot {
-    protected static final int BORDER_COLOR = 0xFF8B8B8B;
-    protected static final int BACKGROUND_COLOR = 0xFF2B2B2B;
-
-    protected static final int COLOR_HOVERED = 0x6633BBFF;
+    protected static final int BORDER_COLOR = 0xFF707070;
+    protected static final int BACKGROUND_COLOR = 0xFF3A3A3A;
+    protected static final int COLOR_HOVERED = 0xD9D4F1FF;
 
     protected static final int BASE_SIZE = 16;
     protected static final int SIZE = BASE_SIZE;
